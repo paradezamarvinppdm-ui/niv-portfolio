@@ -1459,13 +1459,12 @@ button:focus-visible {
     align-items: stretch;
     gap: 8px;
     padding: 88px 20px 24px;
-    background:
-      linear-gradient(
-        180deg,
-        rgba(21, 21, 21, 0.98) 0%,
-        rgba(12, 12, 12, 0.98) 45%,
-        rgba(10, 10, 10, 0.98) 100%
-      );
+    background: linear-gradient(
+      180deg,
+      rgba(21, 21, 21, 0.98) 0%,
+      rgba(12, 12, 12, 0.98) 45%,
+      rgba(10, 10, 10, 0.98) 100%
+    );
     border-left: 1px solid rgba(201, 184, 150, 0.2);
     border-top-left-radius: 16px;
     border-bottom-left-radius: 16px;
@@ -1557,8 +1556,7 @@ button:focus-visible {
   }
 
   .nav::before {
-    background:
-      radial-gradient(
+    background: radial-gradient(
         360px 230px at 15% 18%,
         rgba(201, 184, 150, 0.18),
         transparent 68%

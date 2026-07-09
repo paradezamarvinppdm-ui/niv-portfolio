@@ -253,7 +253,8 @@ if (navToggle && nav && navOverlay) {
   });
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && galleryModal.classList.contains("is-open")) return;
+    if (e.key === "Escape" && galleryModal.classList.contains("is-open"))
+      return;
     if (e.key === "Escape") setNavOpen(false);
   });
 
