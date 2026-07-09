@@ -278,3 +278,11 @@ window.addEventListener("load", () => {
     }, 600);
   }, 2400);
 });
+{
+  "rewrites" [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
