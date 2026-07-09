@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Professional portfolio — showcasing selected work, experience, and contact information."
+    />
+    <title>Marvin P. Paredeza — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;450;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top" class="is-loading">
+    <div class="page-loader" aria-hidden="true">
+      <div class="page-loader__inner">
+        <div class="page-loader__mark">MP</div>
+        <p class="page-loader__name">Marvin P. Paredeza</p>
+        <div class="page-loader__line">
+          <span class="page-loader__progress"></span>
+        </div>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="#">
+          <span class="brand__name">Marvin P. Paredeza</span>
+          <span class="brand__role"
+            >IT Student • Website Developer, Graphic Design &amp; Video
+            Editing</span
+          >
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+      </div>
+      <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+        <a class="nav__link" href="#work">Work</a>
+        <a class="nav__link" href="#design-work">Design</a>
+        <a class="nav__link" href="#about">About</a>
+        <a class="nav__link" href="#experience">Experience</a>
+        <a class="nav__link" href="#contact">Contact</a>
+      </nav>
+    </header>
+    <button
+      class="nav-overlay"
+      type="button"
+      aria-label="Close navigation"
+      tabindex="-1"
+    ></button>
+
+    <main class="container">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero__layout">
+          <div class="hero__content">
+            <p class="hero__eyebrow">Available for opportunities</p>
+            <h1 class="hero__title" id="hero-heading">
+              I'm Marvin your aspiring graphic <em>designer.</em>
+            </h1>
+            <p class="hero__lead">
+              Motivated IT student with a strong foundation in graphic design,
+              video editing, and web development. Proficient in Photoshop,
+              Canva, Filmora, CapCut, and front-end tools, with continuous
+              learning and adaptation to new technologies.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#work">
+                View selected work
+                <span class="btn__arrow" aria-hidden="true">→</span>
+              </a>
+              <a class="btn" href="#contact">Get in touch</a>
+            </div>
+          </div>
+
+          <aside class="profile-card" aria-label="Formal portrait">
+            <img
+              class="profile-card__image"
+              src="img/ProfilePic.jpg"
+              alt="Formal portrait of Marvin P. Paredeza"
+            />
+          </aside>
+        </div>
+        <dl class="hero__meta">
+          <div class="meta-item">
+            <dt class="meta-item__label">Location</dt>
+            <dd class="meta-item__value">Marilao, Bulacan</dd>
+          </div>
+          <div class="meta-item">
+            <dt class="meta-item__label">Focus</dt>
+            <dd class="meta-item__value">
+              Web Development, Graphic Design &amp; Video Editing
+            </dd>
+          </div>
+          <div class="meta-item">
+            <dt class="meta-item__label">Status</dt>
+            <dd class="meta-item__value">FreshGrad</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-heading">
+        <div class="section__header">
+          <h2 class="section__title" id="work-heading">
+            <span class="section__number">01</span>Projects
+          </h2>
+          <p class="section__subtitle">Academic and practical project work</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-card__top">
+              <span class="project-card__tag">Featured</span>
+              <span class="project-card__year">2026</span>
+            </div>
+            <h3 class="project-card__title">
+              FurCare (Capstone) — Lead Developer
+            </h3>
+            <p class="project-card__desc">
+              Mobile application and automated pet feeding system using Arduino.
+              Designed to modernize daily operations for pet boarding facilities
+              by addressing manual booking inefficiencies and feeding schedule
+              accuracy.
+            </p>
+            <div class="project-card__stack">
+              <span class="stack-pill">Flutter</span>
+              <span class="stack-pill">Dart</span>
+              <span class="stack-pill">Firebase</span>
+              <span class="stack-pill">C++</span>
+            </div>
+            <div class="project-card__actions">
+              <button
+                type="button"
+                class="btn btn--view project-card__view"
+                onclick="openGallery(0, 'web')"
+              >
+                View Admin Web
+                <span class="btn__arrow" aria-hidden="true">→</span>
+              </button>
+              <button
+                type="button"
+                class="btn btn--view project-card__view"
+                onclick="openGallery(0, 'mobile')"
+              >
+                View Mobile App
+                <span class="btn__arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__top">
+              <span class="project-card__tag">Internship</span>
+              <span class="project-card__year">2026</span>
+            </div>
+            <h3 class="project-card__title">
+              Social Media Graphics Production
+            </h3>
+            <p class="project-card__desc">
+              Produced a series of promotional ad creatives for MayariTech's
+              SmartPOS system — pairing lifestyle model photography with bold
+              pricing callouts, feature highlights, and payment/ordering-channel
+              icons to keep the brand's offers clear and conversion-ready across
+              social platforms.
+            </p>
+            <div class="project-card__stack">
+              <span class="stack-pill">Canva</span>
+              <span class="stack-pill">Adobe Photoshop</span>
+              <span class="stack-pill">Branding</span>
+            </div>
+            <div class="project-card__actions">
+              <button
+                type="button"
+                class="btn btn--view project-card__view"
+                onclick="openGallery(0, 'socialmedia')"
+              >
+                View Project
+                <span class="btn__arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__top">
+              <span class="project-card__tag">Internship</span>
+              <span class="project-card__year">2026</span>
+            </div>
+            <h3 class="project-card__title">Video Editing for Digital Ads</h3>
+            <p class="project-card__desc">
+              Edited and produced high-quality video content using Filmora and
+              CapCut, including transitions, audio synchronization, and visual
+              effects to improve audience engagement.
+            </p>
+            <div class="project-card__stack">
+              <span class="stack-pill">Filmora</span>
+              <span class="stack-pill">CapCut</span>
+              <span class="stack-pill">Content Editing</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="design-work"
+        aria-labelledby="design-work-heading"
+      >
+        <div class="section__header">
+          <h2 class="section__title" id="design-work-heading">
+            <span class="section__number">02</span>Graphic Design Projects
+          </h2>
+          <p class="section__subtitle">Visual identity and brand systems</p>
+        </div>
+
+        <div class="design-columns">
+          <article class="design-card">
+            <div class="design-card__top">
+              <span class="project-card__tag">Branding</span>
+              <span class="project-card__year">2026</span>
+            </div>
+            <h3 class="design-card__title">
+              Brand-Aligned Promotional Graphics
+            </h3>
+            <p class="design-card__desc">
+              Produced promotional graphics and social media assets while
+              ensuring alignment with branding and communication goals.
+            </p>
+          </article>
+
+          <article class="design-card">
+            <div class="design-card__top">
+              <span class="project-card__tag">Print Design</span>
+              <span class="project-card__year">2026</span>
+            </div>
+            <h3 class="design-card__title">
+              Creative Digital Advertisement Layouts
+            </h3>
+            <p class="design-card__desc">
+              Designed creative layouts for digital advertising materials to
+              support online presence and audience interaction.
+            </p>
+          </article>
+
+          <article class="design-card">
+            <div class="design-card__top">
+              <span class="project-card__tag">Packaging</span>
+              <span class="project-card__year">2026</span>
+            </div>
+            <h3 class="design-card__title">Social Content Visual Series</h3>
+            <p class="design-card__desc">
+              Developed visual content batches for social channels with clear
+              typography, consistent style, and campaign-focused messaging.
+            </p>
+          </article>
+
+          <article class="design-card">
+            <div class="design-card__top">
+              <span class="project-card__tag">Marketing</span>
+              <span class="project-card__year">2026</span>
+            </div>
+            <h3 class="design-card__title">Marketing Poster Design</h3>
+            <p class="design-card__desc">
+              Created poster and publication visuals supporting digital
+              campaigns and user engagement objectives.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="section__header">
+          <h2 class="section__title" id="about-heading">
+            <span class="section__number">03</span>About
+          </h2>
+          <p class="section__subtitle">Approach &amp; expertise</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-block">
+            <h3 class="about-block__title">Profile Summary</h3>
+            <p class="about-block__text">
+              I am an IT student from Pambayang Dalubhasaan ng Marilao with
+              hands-on experience in web development, graphic design, and video
+              editing. I value clean execution, adaptability, and continuous
+              learning in every project I handle.
+            </p>
+          </div>
+          <div class="about-block">
+            <h3 class="about-block__title">Skills</h3>
+            <p class="about-block__text">
+              Technical and soft skills developed through academic projects,
+              internship work, and collaborative activities.
+            </p>
+            <ul class="skills-list" aria-label="Core skills">
+              <li class="skills-list__item">HTML / CSS / C++ / JavaScript</li>
+              <li class="skills-list__item">UI / UX Design</li>
+              <li class="skills-list__item">Project Device Developer</li>
+              <li class="skills-list__item">Google Workspace</li>
+              <li class="skills-list__item">Canva / Photoshop</li>
+              <li class="skills-list__item">Filmora / CapCut</li>
+              <li class="skills-list__item">Problem Solving</li>
+              <li class="skills-list__item">Communication</li>
+              <li class="skills-list__item">Critical Thinking</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="experience"
+        aria-labelledby="experience-heading"
+      >
+        <div class="section__header">
+          <h2 class="section__title" id="experience-heading">
+            <span class="section__number">04</span>Experience
+          </h2>
+          <p class="section__subtitle">Internship, education, and seminars</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item">
+            <time class="timeline__date" datetime="2025"
+              >Dec 2025 — Mar 2026</time
+            >
+            <div>
+              <h3 class="timeline__role">
+                IT Intern — Graphic Designing / Video Editing
+              </h3>
+              <p class="timeline__company">Internship Experience</p>
+              <p class="timeline__desc">
+                Designed promotional graphics and social media content using
+                Canva and Adobe Photoshop. Edited video content with Filmora and
+                CapCut, including transitions, audio synchronization, and visual
+                effects. Produced digital advertisements and marketing materials
+                to support online engagement.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item">
+            <time class="timeline__date" datetime="2021"
+              >Aug 2021 — May 2026</time
+            >
+            <div>
+              <h3 class="timeline__role">
+                Bachelor of Science in Information Technology
+              </h3>
+              <p class="timeline__company">Pambayang Dalubhasaan ng Marilao</p>
+              <p class="timeline__desc">
+                Built technical foundations in software development, UI/UX, and
+                project implementation while completing capstone and practical
+                coursework.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item">
+            <time class="timeline__date" datetime="2025">2025</time>
+            <div>
+              <h3 class="timeline__role">
+                Seminars &amp; Professional Learning
+              </h3>
+              <p class="timeline__company">Academic and Industry Sessions</p>
+              <p class="timeline__desc">
+                Participated in seminars including Converging Architecture,
+                Security, and AI; Beyond Coding; Understanding Agile
+                Development; Ethical Challenges in Education and Technology; and
+                IT Professionals &amp; Ethical Issues Between IT Workers and
+                Employers.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="section__header">
+          <h2 class="section__title" id="contact-heading">
+            <span class="section__number">05</span>Contact
+          </h2>
+          <p class="section__subtitle">Let's connect</p>
+        </div>
+
+        <div class="contact-panel">
+          <div>
+            <h3 class="contact-panel__title">Open to meaningful work</h3>
+            <p class="contact-panel__text">
+              I am open to internships, entry-level roles, and project
+              collaborations in web development, graphic design, and content
+              production.
+            </p>
+          </div>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:paradezamarvinp.pdm@gmail.com">
+              Email
+              <span class="contact-link__icon" aria-hidden="true">→</span>
+            </a>
+            <a
+              class="contact-link"
+              href="https://github.com/morebeans"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+              <span class="contact-link__icon" aria-hidden="true">→</span>
+            </a>
+            <a
+              class="contact-link"
+              href="https://www.linkedin.com/in/marvin-paradeza-82837a41a/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+              <span class="contact-link__icon" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div
+        class="gallery-modal"
+        id="galleryModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="galleryTitle"
+      >
+        <div class="gallery-modal__backdrop" onclick="closeGallery()"></div>
+        <div class="gallery-modal__inner">
+          <button
+            type="button"
+            class="gallery-modal__close"
+            onclick="closeGallery()"
+            aria-label="Close gallery"
+          >
+            ✕
+          </button>
+
+          <div class="gallery-modal__frame">
+            <img class="gallery-modal__image" id="galleryImage" src="" alt="" />
+          </div>
+
+          <div class="gallery-modal__toolbar">
+            <button
+              type="button"
+              class="gallery-modal__nav gallery-modal__nav--prev"
+              onclick="stepGallery(-1)"
+              aria-label="Previous image"
+            >
+              ‹
+            </button>
+            <button
+              type="button"
+              class="gallery-modal__nav gallery-modal__nav--next"
+              onclick="stepGallery(1)"
+              aria-label="Next image"
+            >
+              ›
+            </button>
+          </div>
+
+          <div class="gallery-modal__caption">
+            <span class="gallery-modal__count" id="galleryCount"></span>
+            <h4 class="gallery-modal__title" id="galleryTitle"></h4>
+            <p class="gallery-modal__desc" id="galleryDesc"></p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <span
+          >© <span id="year"></span> Marvin P. Paredeza. All rights
+          reserved.</span
+        >
+        <span
+          >Designed with intention ·
+          <a
+            href="#top"
+            onclick="window.scrollTo({top:0,behavior:'smooth'});return false;"
+            >Back to top</a
+          ></span
+        >
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
